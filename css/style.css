@@ -9,6 +9,11 @@
 
 body {
     color: var(--bs-dark);
+    overflow-x: hidden;
+}
+
+html {
+    overflow-x: hidden;
 }
 
 a {
