@@ -897,9 +897,20 @@ a:hover {
     }
     .service .service-item {
         height: auto;
+        overflow: visible !important;
     }
     .service .service-item::after {
-        display: none;
+        display: none !important;
+    }
+    .service .service-item .service-img {
+        overflow: hidden !important;
+    }
+    .service .service-item .service-img img {
+        width: 100% !important;
+        height: auto !important;
+        max-width: 100%;
+        display: block;
+        transform: none !important;
     }
     .service .service-content {
         position: relative !important;
@@ -907,7 +918,12 @@ a:hover {
         opacity: 1 !important;
         top: auto !important;
         left: auto !important;
-        padding: 30px 20px;
+        padding: 25px 20px;
+        width: 100% !important;
+        box-sizing: border-box;
+    }
+    .service .service-content a.fs-4 {
+        color: var(--bs-white) !important;
     }
     .service .service-title {
         position: relative !important;
@@ -915,6 +931,13 @@ a:hover {
         bottom: auto !important;
         right: auto !important;
         padding: 20px;
+        width: 100% !important;
+        box-sizing: border-box;
+        background: var(--bs-light) !important;
+        margin-top: 0 !important;
+    }
+    .service .service-title h4 {
+        color: var(--bs-dark) !important;
     }
     .service-detail-card {
         margin-bottom: 25px;
