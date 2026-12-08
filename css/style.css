@@ -486,17 +486,29 @@ a:hover {
     position: relative;
     overflow: hidden;
     width: 100%;
-    height: 100%;
     transition: 0.5s;
     z-index: 1;
+    border-radius: 12px;
+    background: var(--bs-white);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.service .service-item .service-img {
+    position: relative;
+    overflow: hidden;
+    height: 260px;
 }
 
 .service .service-item .service-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
     transition: 0.5s;
+    display: block;
 }
 
 .service .service-item:hover .service-img img {
-    transform: scale(1.2);
+    transform: scale(1.05);
 }
 
 .service .service-item::after {
@@ -516,46 +528,48 @@ a:hover {
 }
 
 .service .service-item .service-content {
-    position: absolute;
-    width: 100%;
-    height: auto;
-    top: 50%; 
-    left: 0; 
-    transform: translateY(-50%);
-    transition: 0.5s;
-    opacity: 0;
-    z-index: 3;
+    position: relative !important;
+    transform: none !important;
+    opacity: 1 !important;
+    top: auto !important;
+    left: auto !important;
+    padding: 30px 20px;
+    width: 100% !important;
+    box-sizing: border-box;
+    text-align: center;
 }
 
-.service .service-item:hover .service-content {
-    opacity: 1;
+.service .service-item .service-content a.fs-4 {
+    color: var(--bs-dark) !important;
+    font-size: 1.3rem !important;
+    font-weight: 700;
 }
 
-.service .service-item:hover .service-content a.fs-4 {
-    color: var(--bs-white);
-    transition: 0.5s;
+.service .service-item .service-content a.fs-4:hover {
+    color: var(--bs-primary) !important;
 }
 
-.service .service-item:hover .service-content a.fs-4:hover {
-    color: var(--bs-secondary);
+.service .service-item .service-content p {
+    color: #666;
+    margin-bottom: 20px;
 }
 
 .service .service-item .service-title {
-    position: absolute;
-    width: 100%;
-    height: 80px; 
-    bottom: 0; 
-    right: 0;
-    background: var(--bs-light);
-    display: flex;
-    transition: 0.5s;
-    z-index: 3;
+    display: none;
 }
 
-.service .service-item:hover .service-title {
-    margin-right: -100%;
+/*** Mobile Services ***/
+@media (max-width: 991px) {
+    .service .service-item .service-img {
+        height: 220px;
+    }
+    .service .service-item .service-content {
+        padding: 25px 20px;
+    }
+    .service .service-item .service-content a.fs-4 {
+        font-size: 1.2rem !important;
+    }
 }
-/*** Services End ***/
 
 /*** Blog Start ***/
 .blog .blog-item .blog-img {
@@ -900,50 +914,6 @@ a:hover {
     }
     .bg-breadcrumb h4 {
         font-size: 32px;
-    }
-    .service .service-item {
-        height: auto;
-        overflow: visible !important;
-    }
-    .service .service-item::after {
-        display: none !important;
-    }
-    .service .service-item .service-img {
-        overflow: hidden !important;
-    }
-    .service .service-item .service-img img {
-        width: 100% !important;
-        height: auto !important;
-        max-width: 100%;
-        display: block;
-        transform: none !important;
-    }
-    .service .service-content {
-        position: relative !important;
-        transform: none !important;
-        opacity: 1 !important;
-        top: auto !important;
-        left: auto !important;
-        padding: 25px 20px;
-        width: 100% !important;
-        box-sizing: border-box;
-    }
-    .service .service-content a.fs-4 {
-        color: var(--bs-white) !important;
-    }
-    .service .service-title {
-        position: relative !important;
-        height: auto !important;
-        bottom: auto !important;
-        right: auto !important;
-        padding: 20px;
-        width: 100% !important;
-        box-sizing: border-box;
-        background: var(--bs-light) !important;
-        margin-top: 0 !important;
-    }
-    .service .service-title h4 {
-        color: var(--bs-dark) !important;
     }
     .service-detail-card {
         margin-bottom: 25px;
