@@ -969,6 +969,13 @@ a:hover {
     .container-fluid.portfolio.py-5,
     .container-fluid.testimonial.py-5 {
         padding: 60px 0 !important;
+        overflow-x: hidden;
+    }
+    .container {
+        overflow-x: hidden;
+    }
+    .container-fluid {
+        overflow-x: hidden;
     }
     .container.py-5 {
         padding-left: 15px !important;
