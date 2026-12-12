@@ -1,10 +1,11 @@
 
 :root {
-    --bs-primary: #FF6600 !important;
+    --bs-primary: #000000 !important;
     --bs-secondary: #000000 !important;
-    --bs-dark: #0a0a0a !important;
-    --bs-light: #f4f4f4 !important;
+    --bs-dark: #000000 !important;
+    --bs-light: #ffffff !important;
     --bs-white: #ffffff !important;
+    --bs-green: #00ff00 !important;
 }
 
 body {
@@ -104,7 +105,7 @@ a:hover {
 }
 
 .btn.btn-primary:hover {
-    background: var(--bs-secondary);
+    background: var(--bs-green);
     color: var(--bs-white);
 }
 
@@ -115,7 +116,7 @@ a:hover {
 }
 
 .btn.btn-secondary:hover {
-    background: var(--bs-primary);
+    background: var(--bs-green);
     color: var(--bs-white);
 }
 /*** Topbar Start ***/
@@ -129,7 +130,7 @@ a:hover {
     text-decoration: none;
 }
 .topbar a:hover {
-    color: var(--bs-secondary);
+    color: var(--bs-green);
 }
 .topbar .text-muted {
     color: var(--bs-white) !important;
@@ -169,14 +170,14 @@ a:hover {
 .navbar .navbar-toggler {
     padding: 8px 15px;
     color: var(--bs-white);
-    background: var(--bs-primary);
+    background: var(--bs-green);
 }
 
 .navbar .navbar-nav .nav-link:hover,
 .navbar .navbar-nav .nav-link.active,
 .sticky-top .navbar .navbar-nav .nav-link:hover,
 .sticky-top .navbar .navbar-nav .nav-link.active {
-    color: var(--bs-primary) !important;
+    color: var(--bs-green) !important;
 }
 
 .navbar .dropdown-toggle::after {
@@ -494,37 +495,30 @@ a:hover {
 }
 
 .service .service-item .service-img {
-    position: relative;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
     overflow: hidden;
-    height: 260px;
 }
 
 .service .service-item .service-img img {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    transition: 0.5s;
     display: block;
 }
 
-.service .service-item:hover .service-img img {
-    transform: scale(1.05);
-}
-
-.service .service-item::after {
+.service .service-item::before {
     content: "";
-    width: 100%;
-    height: 0;
     position: absolute;
     top: 0;
     left: 0;
-    transition: 0.5s;
-    z-index: 2;
-}
-
-.service .service-item:hover:after {
+    width: 100%;
     height: 100%;
-    background: rgba(0, 0, 0, .4);
+    background: rgba(0, 0, 0, 0.7);
+    z-index: 0;
 }
 
 .service .service-item .service-content {
@@ -537,20 +531,20 @@ a:hover {
     width: 100% !important;
     box-sizing: border-box;
     text-align: center;
+    z-index: 1;
 }
 
 .service .service-item .service-content a.fs-4 {
-    color: var(--bs-dark) !important;
+    color: var(--bs-white) !important;
     font-size: 1.3rem !important;
     font-weight: 700;
 }
 
 .service .service-item .service-content a.fs-4:hover {
-    color: var(--bs-primary) !important;
+    color: var(--bs-green) !important;
 }
 
 .service .service-item .service-content p {
-    color: #666;
     margin-bottom: 20px;
 }
 
@@ -560,9 +554,6 @@ a:hover {
 
 /*** Mobile Services ***/
 @media (max-width: 991px) {
-    .service .service-item .service-img {
-        height: 220px;
-    }
     .service .service-item .service-content {
         padding: 25px 20px;
     }
@@ -652,7 +643,7 @@ a:hover {
 
 .footer .footer-item a:hover {
     letter-spacing: 1px;
-    color: var(--bs-primary);
+    color: var(--bs-green);
 }
 
 .footer .footer-item .footer-btn a,
@@ -661,11 +652,11 @@ a:hover {
 }
 
 .footer .footer-item .footer-btn a:hover {
-    background: var(--bs-primary);
+    background: var(--bs-green);
 }
 
 .footer .footer-item .footer-btn a:hover i {
-    color: var(--bs-secondary) !important;
+    color: var(--bs-white) !important;
 }
 .footer .footer-item .footer-btn a {
     color: var(--bs-white);
@@ -679,7 +670,7 @@ a:hover {
     color: var(--bs-white);
 }
 .copyright a {
-    color: var(--bs-primary);
+    color: var(--bs-green);
 }
 .copyright a:hover {
     color: var(--bs-white);
@@ -696,7 +687,7 @@ a:hover {
     bottom: 100px;
     width: 56px;
     height: 56px;
-    background: var(--bs-primary);
+    background: var(--bs-green);
     color: var(--bs-white);
     border-radius: 50%;
     display: flex;
@@ -709,7 +700,7 @@ a:hover {
 }
 .whatsapp-float:hover {
     transform: scale(1.1);
-    background: var(--bs-secondary);
+    background: var(--bs-primary);
     color: var(--bs-white);
 }
 
@@ -806,7 +797,7 @@ a:hover {
     justify-content: center;
     font-size: 32px;
     margin: 0 auto 18px;
-    box-shadow: 0 4px 12px rgba(255,102,0,0.3);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
 }
 .service-detail-card:hover .service-icon {
     background: var(--bs-secondary);
